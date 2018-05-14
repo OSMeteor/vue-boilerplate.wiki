@@ -3,3 +3,7 @@ http://yeoman.io
 http://ju.outofmemory.cn/entry/60101
 
 https://github.com/jbaysolutions/vue-grid-layout
+
+https://github.com/mrholek/coreui-free-vue-admin-template/tree/master/Vue_Starter
+
+https://coreui.io/v1/demo/Vue_Demo/#/base/cards
