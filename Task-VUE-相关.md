@@ -14,3 +14,6 @@ https://github.com/surmon-china/vue-quill-editor
 动态组件   https://cn.vuejs.org/v2/api/#component  例子  https://jsfiddle.net/chrisvfritz/o3nycadu/
 
 vue  code 组件    https://cinwell.com/vuep/#/?id=can-i-use-jsx
+
+
+基准项目参考  https://github.com/nicejade/vue-boilerplate-template  
