@@ -15,6 +15,7 @@ https://github.com/surmon-china/vue-quill-editor
 
 vue  code 组件    https://cinwell.com/vuep/#/?id=can-i-use-jsx
 
+https://getbootstrap.com/docs/4.1/components/card/
 
 基准项目参考  https://github.com/nicejade/vue-boilerplate-template  
 
