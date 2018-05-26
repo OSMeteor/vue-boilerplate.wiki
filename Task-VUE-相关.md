@@ -24,3 +24,5 @@ vue  code 组件    https://cinwell.com/vuep/#/?id=can-i-use-jsx
 vue 布局插件   https://vuejsexamples.com/a-vue-js-component-to-create-and-display-custom-dashboard-like-grid-layouts/#
 
 https://gitlab.com/shellyBits/v-chacheli
+
+在线代码编辑器    http://vue-js.com:3001/topic/5ab1f4a59b1b06e7639cad10
