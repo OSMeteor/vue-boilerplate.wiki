@@ -19,3 +19,6 @@ vue  code 组件    https://cinwell.com/vuep/#/?id=can-i-use-jsx
 基准项目参考  https://github.com/nicejade/vue-boilerplate-template  
 
 不错的前端总结  https://jeffjade.com/2017/09/28/127-nice-front-end-tutorial/
+
+
+vue 布局插件   https://vuejsexamples.com/a-vue-js-component-to-create-and-display-custom-dashboard-like-grid-layouts/#
