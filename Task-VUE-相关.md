@@ -9,3 +9,6 @@ https://github.com/mrholek/coreui-free-vue-admin-template/tree/master/Vue_Starte
 https://coreui.io/v1/demo/Vue_Demo/#/base/cards
 
 https://github.com/surmon-china/vue-quill-editor
+
+
+动态组件   https://cn.vuejs.org/v2/api/#component
