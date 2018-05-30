@@ -13,6 +13,11 @@ https://github.com/surmon-china/vue-quill-editor
 
 动态组件   https://cn.vuejs.org/v2/api/#component  例子  https://jsfiddle.net/chrisvfritz/o3nycadu/
 
+
+https://www.cnblogs.com/zhanyishu/p/6587571.html
+
+
+
 vue  code 组件    https://cinwell.com/vuep/#/?id=can-i-use-jsx
 
 https://getbootstrap.com/docs/4.1/components/card/
