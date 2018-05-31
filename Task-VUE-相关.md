@@ -37,3 +37,5 @@ vue 布局插件   https://vuejsexamples.com/a-vue-js-component-to-create-and-di
 https://gitlab.com/shellyBits/v-chacheli
 
 在线代码编辑器    http://vue-js.com:3001/topic/5ab1f4a59b1b06e7639cad10
+
+懒加载    https://github.com/kaola-fed/blog/issues/184
