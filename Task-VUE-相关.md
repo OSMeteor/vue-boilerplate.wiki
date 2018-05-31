@@ -13,6 +13,11 @@ https://github.com/surmon-china/vue-quill-editor
 
 动态组件   https://cn.vuejs.org/v2/api/#component  例子  https://jsfiddle.net/chrisvfritz/o3nycadu/
 
+使用happypack将vuejs项目webpack初始化构建速度提升50% 
+https://flyyang.github.io/2017/03/09/%E4%BD%BF%E7%94%A8happypack%E5%B0%86vuejs%E9%A1%B9%E7%9B%AEwebpack%E5%88%9D%E5%A7%8B%E5%8C%96%E6%9E%84%E5%BB%BA%E9%80%9F%E5%BA%A6%E6%8F%90%E5%8D%8750/
+
+
+
 
 https://www.cnblogs.com/zhanyishu/p/6587571.html
 
