@@ -5,6 +5,8 @@ https://github.com/baianat/vee-validate
 
 https://github.com/PanJiaChen/vue-element-admin
 
+https://github.com/PanJiaChen/vue-admin-template
+
 https://github.com/ofcold/security-code
 
 input css2 样式  https://codepen.io/andreasstorm/pen/gKGbxo 
