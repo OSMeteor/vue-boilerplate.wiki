@@ -3,6 +3,8 @@ https://github.com/d2-projects/d2-admin
 https://github.com/baianat/vee-validate
 
 
+https://github.com/PanJiaChen/vue-element-admin
+
 https://github.com/ofcold/security-code
 
 input css2 样式  https://codepen.io/andreasstorm/pen/gKGbxo 
