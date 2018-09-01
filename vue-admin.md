@@ -1,1 +1,15 @@
-https://github.com/fantasykai/vue-admin-manager
+https://github.com/iview/iview-admin
+
+https://github.com/fantasykai/vue-admin-manager 
+
+https://github.com/PanJiaChen/vue-element-admin
+
+https://github.com/epicmaxco/vuestic-admin
+
+https://github.com/dongweiming/wechat-admin
+
+https://github.com/PanJiaChen/vue-admin-template
+
+https://github.com/wxs77577/adminify  ok 
+
+
