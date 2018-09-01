@@ -15,5 +15,6 @@ https://github.com/wxs77577/adminify  ok
 https://github.com/lanux/Vue-Admin  借鉴 
 
 https://github.com/tookit/vue-material-admin ok 
+https://github.com/artiely/vue-admin-iview ok 
 
 
