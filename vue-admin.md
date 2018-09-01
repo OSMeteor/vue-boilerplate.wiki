@@ -20,3 +20,10 @@ https://github.com/artiely/vue-admin-iview ok  锁定屏幕
 
 https://github.com/lmxdawn/vue-admin-html  ok RBAC 权限管理
 
+https://github.com/myxingke/vueWechatPlateform   微信公众号管理
+
+
+
+
+https://github.com/Anglay/wmsAdmin
+
