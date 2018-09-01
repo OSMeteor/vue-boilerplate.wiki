@@ -18,4 +18,5 @@ https://github.com/tookit/vue-material-admin ok
 
 https://github.com/artiely/vue-admin-iview ok  锁定屏幕 
 
+https://github.com/lmxdawn/vue-admin-html  ok RBAC 权限管理
 
