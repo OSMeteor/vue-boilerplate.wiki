@@ -28,6 +28,7 @@ https://github.com/BootstrapDash/StarAdmin-Free-Vue-Admin-Template  UI 简洁
 
 https://github.com/iczer/vue-antd-admin  
 
+https://github.com/jingjingke/vue-admin  功能齐全
 
 
 
