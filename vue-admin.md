@@ -32,6 +32,19 @@ https://github.com/jingjingke/vue-admin  功能齐全 组织架构-> 流程管�
 
 https://github.com/wificoin-project/wwas-admin  认证管理
 
+https://tomi-li.github.io/vue2-admin-template/#/index/main  IN+ UI  
+
+https://github.com/mgbq/nxAdmin-template  ok 
+
+https://github.com/mgbq/nx-admin  ok 
+
+https://github.com/zzzzbw/Fame-admin ok 
+
+
+https://github.com/yupeng957/element-admin
+
+
+
 
 https://github.com/Anglay/wmsAdmin
 
