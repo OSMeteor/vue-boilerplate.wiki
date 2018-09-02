@@ -42,6 +42,13 @@ https://github.com/zzzzbw/Fame-admin ok
 
 https://github.com/uncleLian/vue-blog   ok 
 
+https://github.com/auven/adminPage
+
+https://github.com/littlewin-wang/littlewin.admin CMS ok 
+
+https://github.com/webmaster444/vue-element-admin
+
+https://github.com/TonyLuo/iview-vue-admin 
 
 https://github.com/yupeng957/element-admin
 
