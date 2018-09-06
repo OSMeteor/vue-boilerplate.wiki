@@ -3,6 +3,7 @@
 -  https://github.com/xjchenhao/egg-admin-service
 
 ### 权限管理 
+- https://github.com/tookit/vue-material-admin 
 - https://github.com/wjkang/vue-quasar-admin
 
 https://github.com/iview/iview-admin
